@@ -1,0 +1,12 @@
+
+
+#flwr==1.4.0
+#numpy
+#protobuf==3.20.3
+#matplotlib
+#seaborn
+#pandas
+#scikit-learn
+
+## install the below separately
+#pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
